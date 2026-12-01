@@ -1,0 +1,81 @@
+﻿/* Small controls share the same press response across navigation and forms. */
+:where(
+  .back-button,
+  .key-button,
+  a.resume-icon,
+  .tabs button,
+  .command-dialog header button,
+  .contribution-pagination button
+) {
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease,
+    transform 120ms ease;
+}
+:where(
+    .button,
+    .view-all,
+    .view-all-button,
+    .back-button,
+    .key-button,
+    a.resume-icon,
+    .tabs button,
+    .theme-button,
+    .command-dialog button,
+    .contribution-pagination button,
+    .index > a,
+    .project-external-link,
+    .project-source-link,
+    .job-trigger,
+    summary
+  ):not(:disabled):active {
+  transform: scale(0.99);
+}
+.command-dialog header button {
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+}
+:where(.full-stack, .profile-content) summary {
+  width: fit-content;
+}
+
+@media (hover: hover) {
+  .back-button:hover,
+  a.resume-icon:hover,
+  .contribution-pagination button:not(:disabled):hover {
+    background: color-mix(in srgb, var(--ink) 9%, var(--panel));
+    border-color: var(--line);
+    color: var(--ink);
+  }
+  .key-button:hover {
+    background-color: color-mix(in srgb, var(--ink) 2.5%, var(--panel));
+    color: color-mix(in srgb, var(--ink) 55%, var(--muted));
+  }
+  .tabs button:hover,
+  .command-dialog header button:hover,
+  .command-results button:hover {
+    background: color-mix(in srgb, var(--ink) 9%, var(--panel));
+    color: var(--ink);
+  }
+  .view-all:hover {
+    background: var(--soft);
+    color: var(--ink);
+    border-color: var(--line);
+  }
+  .index > a:hover,
+  :where(.full-stack, .profile-content) summary:hover {
+    color: var(--ink);
+  }
+  .project-external-link:hover,
+  .project-source-link:hover,
+  .heatmap-footer a:hover,
+  :where(.empty, .contribution-status) a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}

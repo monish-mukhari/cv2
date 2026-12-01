@@ -1,0 +1,149 @@
+{
+  "jobs": [
+    {
+      "meta": "JUL 2025 — NOW\nGOA, INDIA",
+      "role": "Software Engineer",
+      "company": "ACIES LLP",
+      "items": [
+        "Built a React and Django multi-tenant Admin Center for roles,\n                  permissions, authentication, application deployments and\n                  database connections.",
+        "Implemented Django Allauth account management with SSO, SAML,\n                  LDAP and MFA across tenant environments.",
+        "Developed audit-logged package upload and download workflows\n                  for traceable, compliant application deployments.",
+        "Engineered Revolutio BI APIs with FastAPI, PostgreSQL and\n                  CouchDB, and contributed to its dashboard data-aggregation\n                  engine.",
+        "Identified and remediated authentication, authorization, API\n                  and input-validation vulnerabilities using Burp Suite."
+      ],
+      "tags": [
+        "Django",
+        "FastAPI",
+        "React",
+        "PostgreSQL",
+        "CouchDB",
+        "SAML / LDAP / MFA"
+      ]
+    },
+    {
+      "meta": "AUG — NOV 2024\nMUMBAI, INDIA",
+      "role": "Software Developer Intern",
+      "company": "DIGITRIX AGENCY",
+      "items": [
+        "Worked as a core frontend engineer on LearnLand, an AI-powered\n                  interactive teaching platform.",
+        "Architected its frontend interaction flow with TypeScript,\n                  Next.js, Tailwind and Zustand, integrating Python and FastAPI\n                  services.",
+        "Improved initial load time and responsiveness for high-latency\n                  networks across devices.",
+        "Partnered with product, design and backend teams on\n                  architecture, debugging, testing and production readiness."
+      ],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Zustand",
+        "FastAPI"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "FlowForge — Workflow Automation",
+      "description": "A workflow engine built around recoverable execution:\n                  definitions are versioned, runs keep immutable snapshots, and\n                  interrupted jobs can be retried, replayed or moved through\n                  dead-letter handling. A transactional outbox coordinates\n                  persisted state with Kafka delivery.",
+      "links": [
+        {
+          "href": "https://flowforgeautomation.duckdns.org/",
+          "text": "Live Demo ↗"
+        },
+        {
+          "href": "https://github.com/monish-mukhari/flowforge",
+          "text": "Source Code ↗"
+        }
+      ],
+      "stack": "NEXT.JS / KAFKA\nPOSTGRESQL / DOCKER",
+      "image": "workflow.png",
+      "alt": "FlowForge workflow builder connecting a webhook trigger to Slack, Google Sheets and email actions",
+      "slug": "flowforge"
+    },
+    {
+      "title": "Coauthor — Offline Notes & Whiteboard",
+      "description": "A lightweight Windows desktop app combining Notion-style\n                rich-text notes and Excalidraw-powered whiteboards. Nested\n                folders keep projects organized, while ranked search finds\n                notes by title or content. Queued local autosave keeps your\n                workspace available offline, with no account required.",
+      "links": [
+        {
+          "href": "https://github.com/monish-mukhari/coauthor-downloads/releases/latest",
+          "text": "Download for Windows ↗"
+        },
+        {
+          "href": "https://github.com/monish-mukhari/coauthor-downloads",
+          "text": "GitHub ↗"
+        }
+      ],
+      "stack": "REACT / TYPESCRIPT / TAURI\nTIPTAP / EXCALIDRAW\n8.8 MB INSTALLER",
+      "image": "coauthor-download.png",
+      "alt": "Coauthor download website with the headline Write the idea. Sketch it out. and a Windows download button",
+      "slug": "coauthor"
+    },
+    {
+      "title": "Makeit — Token Launchpad",
+      "description": "A Solana token creator with local metadata uploads,\n                decentralized IPFS storage and Token-22 compatibility, designed\n                to simplify deployment for non-technical users.",
+      "links": [
+        {
+          "href": "https://makeit-livid.vercel.app/",
+          "text": "Live Demo ↗"
+        },
+        {
+          "href": "https://github.com/monish-mukhari/makeit",
+          "text": "Source Code ↗"
+        }
+      ],
+      "stack": "REACT / SOLANA\nWEB3.JS / IPFS",
+      "image": "makeit.png",
+      "alt": "Makeit Solana devnet minting interface with press controls and token artwork",
+      "slug": "makeit"
+    },
+    {
+      "title": "Inkwell — Publishing Platform",
+      "description": "A full-stack publishing product with a Cloudflare Workers\n                backend, JWT-protected content workflows, Prisma migrations and\n                responsive skeleton states.",
+      "links": [
+        {
+          "href": "https://blog-two-theta-w7p9gofxfw.vercel.app/",
+          "text": "Live Demo ↗"
+        },
+        {
+          "href": "https://github.com/monish-mukhari/blog",
+          "text": "Source Code ↗"
+        }
+      ],
+      "stack": "REACT / CLOUDFLARE\nPRISMA / TAILWIND",
+      "image": "blog.png",
+      "alt": "Inkwell publishing platform home page with categories and a featured article",
+      "slug": "inkwell"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Languages",
+      "text": "Java, Python, JavaScript, TypeScript"
+    },
+    {
+      "title": "Frontend",
+      "text": "React, Next.js, Zustand, HTML, CSS, Tailwind, Bootstrap"
+    },
+    {
+      "title": "Backend",
+      "text": "FastAPI, Django, Node.js, Express, Flask, Kafka"
+    },
+    {
+      "title": "Data",
+      "text": "PostgreSQL, CouchDB, MySQL, MongoDB, Redis, Prisma"
+    },
+    {
+      "title": "Cloud",
+      "text": "AWS, GCP, Cloudflare, Docker, Git"
+    },
+    {
+      "title": "Testing",
+      "text": "Vitest, Jest, Cypress, Postman, Burp Suite"
+    },
+    {
+      "title": "Security",
+      "text": "SSO, SAML, LDAP, MFA, JWT, Argon2id, API security"
+    },
+    {
+      "title": "Focus",
+      "text": "APIs, multi-tenancy, event-driven systems, automation"
+    }
+  ]
+}

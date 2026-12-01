@@ -1,0 +1,108 @@
+﻿.view-all-button {
+  position: relative;
+  display: block;
+  width: fit-content;
+  margin: 22px auto;
+  border: 0;
+  padding: 0;
+  text-decoration: none;
+  border-radius: 6px;
+  -webkit-tap-highlight-color: transparent;
+}
+.view-all-button__frame {
+  position: absolute;
+  inset: -5px;
+  pointer-events: none;
+  border: 1px solid rgb(0 0 0 / 5%);
+  border-radius: 11px;
+  transition: border-color 300ms;
+}
+.view-all-button__face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid rgb(0 0 0 / 5%);
+  border-radius: 6px;
+  background: #fafafa;
+  color: #52525b;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 19.5px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 20%);
+  transition:
+    color 300ms,
+    background-color 300ms,
+    box-shadow 300ms;
+}
+.view-all-button__face svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2.5;
+  color: #71717a;
+  transition: color 300ms;
+}
+.view-all-button:hover .view-all-button__frame,
+.view-all-button:focus-visible .view-all-button__frame {
+  border-color: rgb(0 0 0 / 10%);
+}
+.view-all-button:hover .view-all-button__face {
+  background: #f4f4f5;
+  color: #18181b;
+}
+.view-all-button:hover svg {
+  color: #18181b;
+}
+html[data-theme="dark"] .view-all-button__frame,
+html[data-theme="dark"] .view-all-button__face {
+  border-color: rgb(255 255 255 / 5%);
+}
+html[data-theme="dark"] .view-all-button__face {
+  background: #09090b;
+  color: #a1a1aa;
+  box-shadow:
+    0 10px 15px -3px rgb(0 0 0 / 80%),
+    0 4px 6px -4px rgb(0 0 0 / 80%);
+}
+html[data-theme="dark"] .view-all-button:hover .view-all-button__frame,
+html[data-theme="dark"] .view-all-button:focus-visible .view-all-button__frame {
+  border-color: rgb(255 255 255 / 10%);
+}
+html[data-theme="dark"] .view-all-button:hover .view-all-button__face {
+  background: #121214;
+  color: #f4f4f5;
+}
+html[data-theme="dark"] .view-all-button:hover svg {
+  color: #d4d4d8;
+}
+.contribution-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 24px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.contribution-pagination button {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+}
+.contribution-pagination button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.contribution-status {
+  padding: 0 0 12px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+.contribution-status a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

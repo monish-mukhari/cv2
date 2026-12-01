@@ -1,0 +1,390 @@
+.reference-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  --project-gap: 40px;
+  column-gap: var(--project-gap);
+  row-gap: 48px;
+  padding: 24px 16px 48px;
+  position: relative;
+}
+.reference-project-grid:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 24px;
+  left: 50%;
+  width: 1px;
+  background: repeating-linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--ink) 30%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+  pointer-events: none;
+}
+.reference-project-card {
+  position: relative;
+  min-width: 0;
+  cursor: pointer;
+}
+.reference-project-card:nth-child(n + 3):before {
+  content: "";
+  position: absolute;
+  top: -24px;
+  left: 0;
+  width: calc(200% + var(--project-gap));
+  height: 1px;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to right,
+    color-mix(in srgb, var(--ink) 30%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+}
+.reference-project-card:nth-child(even):before {
+  display: none;
+}
+.project-art {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.4;
+  border: 1px solid #0000000d;
+  border-radius: 12px;
+  background: #fafafacc;
+  box-shadow: 0 1px 2px #0000000d;
+  overflow: hidden;
+  padding: 16px 16px 0;
+  transition:
+    box-shadow 0.3s,
+    border-color 0.3s;
+}
+.reference-project-card:is(:hover, :focus-within) .project-art {
+  box-shadow:
+    0 4px 6px -1px #0000001a,
+    0 2px 4px -2px #0000001a;
+  border-color: #0000001a;
+}
+.project-art-background {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  pointer-events: none;
+}
+.project-preview-window {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 85%;
+  border: 1px solid #0000000d;
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  background: #fff;
+  box-shadow: 0 -8px 30px #0000000f;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+.project-preview-window img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 9px 9px 0 0;
+}
+.reference-project-content {
+  margin-top: 16px;
+  padding: 0 2px;
+}
+.reference-project-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.reference-project-heading h3 {
+  font-size: 15px;
+  line-height: 18.75px;
+  font-weight: 700;
+}
+.project-stretched-link:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.project-live {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border: 1px solid #e4e4e780;
+  border-radius: 999px;
+  background: var(--bg);
+  width: max-content;
+  flex: none;
+  font-size: 11px;
+  line-height: 16.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.project-live i {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: #10b981;
+}
+.reference-project-content > p {
+  margin-top: 6px;
+  padding-right: 8px;
+  font-size: 13px;
+  line-height: 21.125px;
+  color: var(--muted);
+}
+.reference-project-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+.project-technologies {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 4;
+}
+.project-technology {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 16px;
+  cursor: default;
+}
+.project-technology img {
+  width: 14px;
+  height: 14px;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+.project-technology:hover img {
+  opacity: 1;
+}
+.project-tech-label {
+  padding: 2px 6px;
+  border: 1px solid #0000004d;
+  border-radius: 3px;
+  font-size: 9px;
+  line-height: 9px;
+  color: var(--muted);
+}
+.project-tech-tooltip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translate(-50%, 5px);
+  opacity: 0;
+  visibility: hidden;
+  white-space: nowrap;
+  background: #27272a;
+  color: #f4f4f5;
+  font-size: 10px;
+  line-height: 15px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  box-shadow: 0 12px 20px #0002;
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+  pointer-events: none;
+  z-index: 10;
+}
+.project-technology:hover .project-tech-tooltip,
+.project-technology:focus-visible .project-tech-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+.project-external-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+  position: relative;
+  z-index: 4;
+  flex: none;
+  transition: color 0.3s;
+}
+.project-external-link svg {
+  width: 12px;
+  height: 12px;
+}
+.reference-project-card:hover .project-external-link {
+  color: var(--ink);
+}
+.project-source-link {
+  display: inline-block;
+  position: relative;
+  z-index: 4;
+  font-size: 10px;
+  line-height: 15px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+.project-source-link:hover {
+  text-decoration: underline;
+}
+.project-detail {
+  padding: 24px 16px 48px;
+}
+.project-detail h2 {
+  font-size: 18px;
+  margin-top: 24px;
+}
+.project-detail > p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.project-detail .project-technologies {
+  margin-top: 18px;
+}
+.project-detail-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.project-detail-image {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+html[data-theme="dark"] .project-art {
+  border-color: #ffffff0d;
+  background: #09090bcc;
+}
+html[data-theme="dark"] .project-art:hover {
+  border-color: #ffffff1a;
+}
+html[data-theme="dark"] .project-preview-window {
+  background: #0a0a0a;
+  border-color: #ffffff26;
+  box-shadow: 0 -8px 30px #0008;
+}
+html[data-theme="dark"] .project-live {
+  background: #18181b80;
+  border-color: #27272a80;
+}
+html[data-theme="dark"] .project-tech-label {
+  border-color: #ffffff26;
+}
+html[data-theme="dark"] .project-tech-tooltip {
+  background: #f4f4f5;
+  color: #27272a;
+}
+html[data-theme="dark"] .reference-project-grid:before,
+html[data-theme="dark"] .reference-project-card:before {
+  background: repeating-linear-gradient(
+    to bottom,
+    #ffffff26 0 1px,
+    transparent 1px 6px
+  );
+}
+html[data-theme="dark"] .reference-project-card:before {
+  background: repeating-linear-gradient(
+    to right,
+    #ffffff26 0 1px,
+    transparent 1px 6px
+  );
+}
+@media (max-width: 767px) {
+  .reference-project-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-bottom: 48px;
+  }
+  .reference-project-grid:before,
+  .reference-project-card:before {
+    display: none;
+  }
+  .project-technology img {
+    width: 16px;
+    height: 16px;
+  }
+  .project-external-link {
+    font-size: 11px;
+  }
+  .reference-project-content > p {
+    margin-top: 8px;
+  }
+}
+@media (max-width: 639px) {
+  .project-art {
+    aspect-ratio: 1.25;
+    padding: 14px 14px 0;
+  }
+  .reference-project-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-art,
+  .project-tech-tooltip {
+    transition: none;
+  }
+  .project-art-background {
+    transform: none !important;
+  }
+}
+.project-art-background {
+  opacity: 0;
+  transform: scale(1);
+  transition:
+    opacity 300ms ease-out,
+    transform 300ms ease-out;
+  background: #183b34 url("/assets/project-hover-art.webp") 0 0 / 200% 200%
+    no-repeat;
+}
+.reference-project-card:has(:focus-visible) .project-art-background {
+  opacity: 1;
+  transform: scale(1.05);
+}
+@media (hover: hover) {
+  .reference-project-card:hover .project-art-background {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-art-background {
+    transition: none;
+  }
+}
+.project-art-background[data-project="coauthor"] {
+  background-position: 100% 0;
+}
+.project-art-background[data-project="makeit"] {
+  background-position: 0 100%;
+}
+.project-art-background[data-project="inkwell"] {
+  background-position: 100% 100%;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .reference-project-grid {
+    --project-gap: 20px;
+    padding-inline: 8px;
+  }
+  .reference-project-bottom {
+    flex-wrap: wrap;
+  }
+}
