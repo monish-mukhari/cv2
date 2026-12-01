@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { GitPullRequest, GitMerge, ExternalLink } from "lucide-react";
+import { GitPullRequest, GitMerge } from "lucide-react";
 import ViewAllButton from "./ViewAllButton";
 export { default as Activity } from "./GitHubActivity";
 type PR = { id: number; title: string; html_url: string; number: number };
@@ -142,7 +142,6 @@ export function Contributions({ all = false }: { all?: boolean }) {
                   {p.number}
                 </small>
               </div>
-              <ExternalLink />
             </a>
           ))
         ) : (

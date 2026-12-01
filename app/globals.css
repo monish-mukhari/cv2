@@ -671,11 +671,6 @@ section {
 html[data-theme="dark"] .contribution[data-status="open"] > svg:first-child {
   color: #3fb950;
 }
-.contribution > svg:last-child {
-  margin-left: auto;
-  color: var(--subtle);
-  width: 12px;
-}
 .contribution strong {
   display: block;
   font-size: 14px;
