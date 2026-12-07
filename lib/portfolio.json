@@ -54,7 +54,7 @@
       ],
       "stack": "NEXT.JS / KAFKA\nPOSTGRESQL / DOCKER",
       "image": "workflow.png",
-      "alt": "FlowForge workflow builder connecting a webhook trigger to Slack, Google Sheets and email actions",
+      "alt": "FlowForge dashboard showing four published workflows with Gmail, webhook, Slack, Google Sheets and Solana integrations",
       "slug": "flowforge"
     },
     {
