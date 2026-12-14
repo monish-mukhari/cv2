@@ -558,6 +558,10 @@ section {
 }
 .heatmap-scroll {
   overflow-x: auto;
+  overflow-y: hidden;
+  /* Leave room for edge cells to scale on hover. */
+  padding: 2px;
+  margin: -2px;
   scrollbar-width: thin;
 }
 .calendar-grid {
